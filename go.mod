@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/sdi12
+module github.com/ThingsPanel/thingspanel-plugin-sdi12
 
 go 1.22
 
